@@ -13,7 +13,7 @@ if (contactForm) {
                 "http://localhost:8080/PortfolioBackend/contact",
                 {
                     method: "POST",
-                    body: formData
+                  body: new URLSearchParams(formData)
                 }
             );
 
